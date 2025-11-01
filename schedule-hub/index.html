@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Schedule Hub</title>
+  <link rel="icon" type="image/png" href="tce.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header>
+    <span class="menu-icon" id="hamburger">&#9776;</span>
+    SCHEDULE HUB
+    <div class="header-right">
+      <button id="themeToggle">🌞</button>
+      <button id="logoutBtn" class="hidden">Logout</button>
+    </div>
+  </header>
+
+  <!-- LOGIN PAGE -->
+  <div id="loginPage" class="login-container">
+    <h2>Login</h2>
+    <form id="loginForm">
+      <label>Login As</label>
+      <select id="role" required>
+        <option value="">-- Select Role --</option>
+        <option value="student">Student</option>
+        <option value="staff">Staff</option>
+      </select>
+      <label>Username</label>
+      <input type="text" id="username" required placeholder="Enter username" />
+      <label>Password</label>
+      <input type="password" id="password" required placeholder="Enter password" />
+      <button type="submit">Sign In</button>
+    </form>
+  </div>
+
+  <!-- HOME PAGE -->
+  <div id="homePage">
+    <aside id="sideMenu" class="side-menu">
+      <div id="menu"></div>
+    </aside>
+    <main id="content"></main>
+  </div>
+
+  <script src="script/dashboard.js"></script>
+  <script src="script/timetable.js"></script>
+  <script src="script/schedule.js"></script>
+  <script src="script/notice.js"></script>
+  <script src="script/staff.js"></script>
+  <script src="script/main.js"></script>
+</body>
+</html>
